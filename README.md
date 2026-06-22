@@ -1,0 +1,1 @@
+Артефакты по задаче про наши рабочие инструменты Sentry, Sonar, Trivy, Grafana, Graylog
